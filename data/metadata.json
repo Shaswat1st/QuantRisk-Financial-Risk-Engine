@@ -1,0 +1,24 @@
+{
+    "project": "Real-Time Financial Risk and Volatility Engine",
+    "data_source": "Yahoo Finance via yfinance",
+    "instruments": [
+        "^NSEI",
+        "RELIANCE.NS",
+        "TCS.NS",
+        "HDFCBANK.NS",
+        "INFY.NS"
+    ],
+    "frequency": "Daily",
+    "price_type": "Adjusted closing price",
+    "start_date": "2018-01-01 00:00:00",
+    "end_date": "2026-12-11 00:00:00",
+    "observations": 2209,
+    "missing_values": {
+        "^NSEI": 5,
+        "RELIANCE.NS": 1,
+        "TCS.NS": 1,
+        "HDFCBANK.NS": 1,
+        "INFY.NS": 1
+    },
+    "downloaded_at_utc": "2026-12-12T07:31:24.778591+00:00"
+}

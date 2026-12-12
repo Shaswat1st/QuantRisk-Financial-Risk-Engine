@@ -1,0 +1,11 @@
+Scenario,Portfolio_Return_%,Profit_Loss_INR,Loss_INR,Remaining_Capital_INR,Stress_Type,Loss_Percent,Severity
+Extreme Crisis,-35.0,-35000.0,35000.0,65000.0,Market Shock,35.0,Critical
+Systemic Financial Crisis,-28.749999999999996,-28749.999999999996,28749.999999999996,71250.0,Sector Shock,28.749999999999996,Critical
+Severe Crash,-20.0,-20000.0,20000.0,80000.0,Market Shock,20.0,High
+Technology Crash,-15.0,-15000.0,15000.0,85000.0,Sector Shock,15.0,High
+Banking Crisis,-12.0,-12000.0,12000.0,88000.0,Sector Shock,12.0,Moderate
+Moderate Crash,-10.0,-10000.0,10000.0,90000.0,Market Shock,10.0,Moderate
+Energy Business Shock,-9.0,-9000.0,9000.0,91000.0,Sector Shock,9.0,Moderate
+Mixed Sector Movement,-5.499999999999999,-5499.999999999999,5499.999999999999,94500.0,Sector Shock,5.499999999999999,Moderate
+Market Correction,-5.0,-5000.0,5000.0,95000.0,Market Shock,5.0,Moderate
+Market Recovery,10.0,10000.0,-10000.0,110000.0,Market Shock,-10.0,No Loss
